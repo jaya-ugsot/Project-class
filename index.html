@@ -3,45 +3,109 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Pulse | Music That Moves You</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    
-    <header>
-        <h1>TechFest 2026</h1>
-        <a href="index.html">Home</a>|
-        <a href="events.html">events</a>|
-        <a href="Register.html">Register</a>|
+    <!-- ========== 1. NAVBAR ========== -->
+    <header class="navbar">
+        <a href="#home" class="logo">Pulse</a>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#pricing">Pricing</a>
+        </nav>
     </header>
-<hr>
-<main>
 
 
-    <h2>Welcome</h2>
-    <p>TechFest is a <strong>two day</strong> tech fest for all students.</p>
-    <p>Date:<mark>12 and 13 december</mark></p>
+    <!-- ========== 2. HERO ========== -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <p class="tag">New: Pulse 2.0 is here</p>
+            <h1>Music that <span class="highlight">moves</span> with you</h1>
+            <p class="hero-desc">
+                Stream millions of songs, build your own playlists
+                and listen offline. Anytime, anywhere.
+            </p>
+            <a href="#pricing" class="btn">Get Started</a>
+        </div>
 
-    <figure>
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR14kx_PZ8WX9-3WaWavebiwIecNh6gv3RnOmKYr54dFw&s=10" height="150" width="200"><br>
-        <caption>TechFest 2026</caption>
-    </figure>
+        <div class="hero-image">🎧</div>
+    </section>
 
-    <h2>Why Join?</h2>
-    
-    <ul>
-        <li>Learn new skills</li>
-        <li>Make new friends</li>
-        <li>Win prizes</li>
-    </ul>
 
-</main>
-    <hr>
+    <!-- ========== 3. FEATURES ========== -->
+    <section class="features" id="features">
+        <h2 class="section-title">Why Pulse?</h2>
 
-<footer>
-    <p>&copy; 2026 TechFest | <a href="mailto:">Email us</a></p>
-</footer>
+        <div class="cards">
+            <div class="card">
+                <div class="card-icon">📶</div>
+                <h3>Offline Mode</h3>
+                <p>Download your songs and listen without internet.</p>
+            </div>
 
+            <div class="card">
+                <div class="card-icon">🔊</div>
+                <h3>HD Audio</h3>
+                <p>Crystal clear sound that makes every beat hit harder.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">✨</div>
+                <h3>Smart Playlists</h3>
+                <p>Playlists that learn your mood and taste.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== 4. PRICING ========== -->
+    <section class="pricing" id="pricing">
+        <h2 class="section-title">Simple Pricing</h2>
+
+        <div class="cards">
+            <div class="plan">
+                <h3>Free</h3>
+                <p class="price">₹0<span>/month</span></p>
+                <ul>
+                    <li>Ads between songs</li>
+                    <li>Standard audio</li>
+                    <li>Online only</li>
+                </ul>
+                <a href="#" class="btn">Start Free</a>
+            </div>
+
+            <div class="plan">
+                <h3>Pro</h3>
+                <p class="price">₹99<span>/month</span></p>
+                <ul>
+                    <li>No ads</li>
+                    <li>HD audio</li>
+                    <li>Offline downloads</li>
+                </ul>
+                <a href="#" class="btn">Go Pro</a>
+            </div>
+
+            <div class="plan">
+                <h3>Family</h3>
+                <p class="price">₹179<span>/month</span></p>
+                <ul>
+                    <li>Up to 6 accounts</li>
+                    <li>HD audio</li>
+                    <li>Offline downloads</li>
+                </ul>
+                <a href="#" class="btn">Choose Family</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== 5. FOOTER ========== -->
+    <footer class="footer">
+        <p>© 2026 Pulse Music. Made with ❤ by students.</p>
+    </footer>
 
 </body>
 </html>
